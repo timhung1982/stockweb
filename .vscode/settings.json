@@ -14,5 +14,10 @@
   "files.autoSave": "afterDelay",
   "editor.wordWrap": "on",
   "editor.minimap.enabled": false,
-  "workbench.startupEditor": "none"
+  "workbench.startupEditor": "none",
+  "python.terminal.launchArgs": [
+    "-m",
+    "streamlit",
+    "run"
+  ]
 }
