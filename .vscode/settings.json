@@ -9,15 +9,14 @@
     "requirements.txt": true,
     "setup.sh": true,
     "start.sh": true,
-    "README.md": true
+    "README.md": true,
+    "start_web.py": true
   },
   "files.autoSave": "afterDelay",
   "editor.wordWrap": "on",
   "editor.minimap.enabled": false,
   "workbench.startupEditor": "none",
   "python.terminal.launchArgs": [
-    "-m",
-    "streamlit",
-    "run"
+    "start_web.py"
   ]
 }
