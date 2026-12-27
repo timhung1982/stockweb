@@ -1,0 +1,17 @@
+[server]
+address = "localhost"
+runOnSave = true
+showEmailPrompt = false
+port = 8501
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#d6002a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f1ec"
+textColor = "#17171b"
+baseRadius = "large"
+headingFontWeights = 800

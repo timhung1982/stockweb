@@ -1,0 +1,18 @@
+{
+  "files.exclude": {
+    "**/.*": true,
+    "check.py": true,
+    "open.*": true,
+    "edit.*": true,
+    "stock.db*": true,
+    "**/__pycache__": true,
+    "requirements.txt": true,
+    "setup.sh": true,
+    "start.sh": true,
+    "README.md": true
+  },
+  "files.autoSave": "afterDelay",
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "workbench.startupEditor": "none"
+}

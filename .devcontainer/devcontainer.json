@@ -1,0 +1,31 @@
+{
+  "name": "我的選股網頁",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "hostRequirements": {
+    "cpus": 2
+  },
+  "postCreateCommand": "bash setup.sh",
+  "postAttachCommand": "bash start.sh",
+  "forwardPorts": [
+    8501
+  ],
+  "portsAttributes": {
+    "8501": {
+      "label": "我的選股網頁",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "MS-CEINTL.vscode-language-pack-zh-hant",
+        "GitHub.copilot-chat"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "app.py"
+      ]
+    }
+  }
+}
