@@ -5,7 +5,10 @@
 ## 專案
 - 只有一個程式檔：`app.py`，用 Streamlit 寫成網頁。功能都加在這個檔案，不要另開新檔。
 - 直接修改 `app.py`，保留原本的功能，網頁標題維持「我的選股網頁」，除非使用者要求改名。不要安裝新套件，也不要執行 streamlit；使用者的網頁已經開著，存檔後會自動更新。
-- 圖表用 Streamlit 內建的 `st.line_chart`。漲用紅色、跌用綠色。
+- 圖表要固定，不能用滑鼠拖動或縮放：用 `st.altair_chart`，不要加 `.interactive()`，也不要用 `st.line_chart`、`st.bar_chart`。altair 已經隨 Streamlit 裝好。
+- `app.py` 裡如果已經有「畫線圖」「畫長條」這兩個函式，直接拿來用，不要重寫。
+- 圖上的文字都橫著寫，日期用 2026/03 這種格式，單位寫在左上角。長條在 12 根以內時，把數字寫在長條上。
+- 漲用紅色、跌用綠色。
 
 ## 資料庫 stock.db（SQLite，約 2 GB）
 - 一律用唯讀開啟：`sqlite3.connect("file:stock.db?mode=ro", uri=True)`。絕對不可以修改或刪除。
