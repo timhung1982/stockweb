@@ -4,11 +4,14 @@
 
 ## 專案
 - 只有一個程式檔：`app.py`，用 Streamlit 寫成網頁。功能都加在這個檔案，不要另開新檔。
-- 直接修改 `app.py`，保留原本的功能，網頁標題維持「我的選股網頁」，除非使用者要求改名。不要安裝新套件，也不要執行 streamlit；使用者的網頁已經開著，存檔後會自動更新。
+- 直接修改 `app.py`，保留原本的功能，網頁標題維持「我的選股網頁」，除非使用者要求改名。不要安裝新套件，也不要執行 streamlit run；使用者的網頁已經開著，存檔後會自動更新。
 - 圖表要固定，不能用滑鼠拖動或縮放：用 `st.altair_chart`，不要加 `.interactive()`，也不要用 `st.line_chart`、`st.bar_chart`。altair 已經隨 Streamlit 裝好。
 - `app.py` 裡如果已經有「畫線圖」「畫長條」這兩個函式，直接拿來用，不要重寫。
 - 圖上的文字都橫著寫，日期用 2026/03 這種格式，單位寫在左上角。長條在 12 根以內時，把數字寫在長條上。
 - 漲用紅色、跌用綠色。
+- 新的變數和函式名稱，用簡單常用的字，例如「季名稱」。不要用筆畫多、長得像的字，例如「籤」和「籠」，很容易打錯。同一個名稱前後要一模一樣。
+- 改完 `app.py`，一定要執行這一行，實際跑過整個網頁一次。只做語法檢查，抓不到名稱打錯。印出「有錯誤」就修好再跑一次，直到印出「沒有錯誤」：
+  `python -c "from streamlit.testing.v1 import AppTest; a = AppTest.from_file('app.py', default_timeout=120).run(); print('有錯誤：', a.exception[0].value) if a.exception else print('沒有錯誤')"`
 
 ## 資料庫 stock.db（SQLite，約 2 GB）
 - 一律用唯讀開啟：`sqlite3.connect("file:stock.db?mode=ro", uri=True)`。絕對不可以修改或刪除。
