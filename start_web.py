@@ -15,7 +15,8 @@ except OSError:
 if 已開:
     if os.environ.get("CODESPACES"):
         print("\n網頁已經開著，不用再按 ▶。看右邊那一格就好。")
-        print("看不到的話，按下方的「連接埠（Ports）」，再按 8501 旁邊的地球圖示。\n")
+        print("看不到的話，按住 Ctrl，再點下面這個網址：\n")
+        print(f"https://{os.environ['CODESPACE_NAME']}-8501.{os.environ.get('GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN', 'app.github.dev')}\n")
     else:
         print("\n網頁已經開著，幫你打開瀏覽器。\n")
         webbrowser.open(網址)
